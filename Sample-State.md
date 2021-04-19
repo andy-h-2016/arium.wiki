@@ -19,22 +19,25 @@
         id: 1,
         total: 38,
         today: 3,
+        streak: 5, (streak gives double speed)
         userId: 113,
         terrariumId: 123,
       },
       2: {
         id: 2,
         total: 38,
-        today: 3,    
+        today: 3,
+        streak: 2,    
         userId: 253,
         terrariumId: 199,
       },     
   },
+
   terrariums{
       199: {
         id: 1,
         title: "Han's Terrarium!",
-        level: 3, //(changes to new background at 7 and 14 and 21)
+        level: 3, //(0-30, increments on reaching goal, decrements if below half of goal, else stays the same, streak gives double speed)
         health: 3, //(min 0, max is user.goal)
         userId: 113,
       },
@@ -49,7 +52,7 @@
   ui: {
     loading: true/false,
     modal: true/false,
-    darkMode: true/false
+    darkMode: true/false //(dark mode with nightscape and lights) BONUS bonus
   },
   errors: {
       sessionErrors: {
