@@ -33,7 +33,7 @@
       },     
   },
 
-  terrariums {
+  terrariums: {
       123: {
         id: 1,
         title: "Han's Terrarium!",
@@ -48,8 +48,7 @@
         health: 6,
         userId: 253,        
       },
-    },
-    
+    },    
   ui: {
      loading: true/false,
      modal: true/false,
