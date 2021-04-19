@@ -45,8 +45,7 @@
         userId: 253,
         health: 6,
       },
-    },
-    
+    },    
   ui: {
     loading: true/false,
     modal: true/false,
