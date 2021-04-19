@@ -34,14 +34,14 @@
   },
 
   terrariums {
-      199: {
+      123: {
         id: 1,
         title: "Han's Terrarium!",
         level: 3, //(0-30, increments on reaching goal, decrements if below half of goal, else stays the same, streak gives double speed)
         health: 3, //(min 0, max is user.goal)
         userId: 113,
       },
-      123: {
+      199: {
         id: 2,
         title: "Fluff's Terrarium!",
         level: 1, 
