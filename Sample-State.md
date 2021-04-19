@@ -12,7 +12,7 @@
           donator: true,
       }
   }, 
- waterLogs: {  
+ waterTrackers: {  
       1: {
         id: 1,
         total: 38,
