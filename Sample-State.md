@@ -4,7 +4,7 @@
       113: {
           id: 113,
           username: "HanShotFirst497",
-          goal: 8,  //(min 1 max 10, we will ask users on signup for their typical consumption and set max to that amount +1cup)
+          goal: 8,  //(min 1 max 10; ask users on signup for typical amount and set max to that +1)
           donator: false,    
       },
       253: {
