@@ -34,16 +34,16 @@
       199: {
         id: 1,
         title: "Han's Terrarium!",
-        level: 3,   
-        userId: 113,
+        level: 3, //(changes to new background at 7 and 14 and 21)
         health: 3, //(min 0, max is user.goal)
+        userId: 113,
       },
       123: {
         id: 2,
         title: "Fluff's Terrarium!",
-        level: 1,   
-        userId: 253,
+        level: 1, 
         health: 6,
+        userId: 253,        
       },
     },    
   ui: {
