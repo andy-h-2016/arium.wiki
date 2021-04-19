@@ -54,10 +54,9 @@
     modal: true/false,
     darkMode: true/false //(dark mode with nightscape and lights) BONUS bonus
   },
-  errors: {
-      sessionErrors: {
-                   login: ["Incorrect username/password combination"]                   
-      },
+  errors: {  
+          ["Incorrect username/password combination"]                   
+  },
   },
   session: { currentUserId: 253 }
 }
