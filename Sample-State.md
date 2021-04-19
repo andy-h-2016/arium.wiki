@@ -4,22 +4,21 @@
       113: {
           id: 113,
           username: "HanShotFirst497",
-          goal: 8,  //(min 1 max 10; ask users on signup for typical amount and set max to that +1)
           donator: false,    
       },
       253: {
           id: 253,
           username: "FluffIsBest",
-          goal: 5,
           donator: true,
       }
   }, 
- water: {
+ waterLogs: {  
       1: {
         id: 1,
         total: 38,
         today: 3,
-        streak: 5, (streak gives double speed)
+        streak: 5, (streak gives double speed),
+        goal: 8,  //(min 1 max 10; ask users on signup for typical amount and set max to that +1),
         userId: 113,
         terrariumId: 123,
       },
@@ -27,7 +26,8 @@
         id: 2,
         total: 38,
         today: 3,
-        streak: 2,    
+        streak: 2,
+        goal: 5,
         userId: 253,
         terrariumId: 199,
       },     
