@@ -53,14 +53,14 @@
   ui: {
      loading: true/false,
      modal: true/false,
-     darkMode: true/false //(dark mode with nightscape and lights) BONUS bonus
+     darkMode: true/false, //(dark mode with nightscape and lights) BONUS bonus
   },
   errors: {  
          login: ["Incorrect username/password combination"],
-         registration: ["Invalid email/ Email has already been taken"]           
+         registration: ["Invalid email/ Email has already been taken"],          
   },
   session: { 
-         currentUserId: 253 
+         currentUserId: 253, 
   }
 }
 ```
