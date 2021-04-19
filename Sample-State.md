@@ -33,7 +33,7 @@
       },     
   },
 
-  terrariums{
+  terrariums {
       199: {
         id: 1,
         title: "Han's Terrarium!",
@@ -48,16 +48,19 @@
         health: 6,
         userId: 253,        
       },
-    },    
+    },
+    
   ui: {
-    loading: true/false,
-    modal: true/false,
-    darkMode: true/false //(dark mode with nightscape and lights) BONUS bonus
+     loading: true/false,
+     modal: true/false,
+     darkMode: true/false //(dark mode with nightscape and lights) BONUS bonus
   },
   errors: {  
-          ["Incorrect username/password combination"]                   
+         login: ["Incorrect username/password combination"],
+         registration: ["Invalid email/ Email has already been taken"]           
   },
-  },
-  session: { currentUserId: 253 }
+  session: { 
+         currentUserId: 253 
+  }
 }
 ```
