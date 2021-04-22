@@ -4,12 +4,16 @@
       113: {
           id: 113,
           username: "HanShotFirst497",
-          donator: false,    
+          donator: false,   
+          goal: 5, 
+         bio: 'this is my bio'
       },
       253: {
           id: 253,
           username: "FluffIsBest",
           donator: true,
+          goal: 8,  //(min 1 max 10; ask users on signup for typical amount and set max to that +1),
+         bio: 'this is my bio'
       }
   }, 
  waterTrackers: {  
@@ -18,7 +22,6 @@
         total: 38,
         today: 3,
         streak: 5, (streak gives double speed),
-        goal: 8,  //(min 1 max 10; ask users on signup for typical amount and set max to that +1),
         userId: 113,
         terrariumId: 123,
       },
@@ -27,7 +30,6 @@
         total: 38,
         today: 3,
         streak: 2,
-        goal: 5,
         userId: 253,
         terrariumId: 199,
       },     
